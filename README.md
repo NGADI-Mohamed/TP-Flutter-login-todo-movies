@@ -1,5 +1,9 @@
 # 🚀 TP Flutter : Authentication _ To Do List _ Movies App
 
+## 🌐 Live Demo
+
+🚀 [View Live Website](https://ngadi-mohamed.github.io/TP-Flutter-login-todo-movies/)
+
 ## 📸 Screenshots
 
 ### Home Page
@@ -37,10 +41,6 @@
   <img src="screenshots/movies_home.png" width="300">
   <img src="screenshots/movie_details.png" width="300">
 </p>
-
-## 🌐 Live Demo
-
-🚀 [View Live Website](https://ngadi-mohamed.github.io/TP-Flutter-login-todo-movies/)
 
 ## 👨‍💻 Author
 
