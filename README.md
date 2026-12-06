@@ -1,17 +1,47 @@
-# flutter_colle
+# 🚀 TP Flutter : Authentication _ To Do List _ Movies App
 
-A new Flutter project.
+## 📸 Screenshots
 
-## Getting Started
+### Home Page
 
-This project is a starting point for a Flutter application.
+<p align="center">
+  <img src="screenshots/home.png" width="300">
+  <img src="screenshots/drawer_menu1.png" width="300">
+</p>
 
-A few resources to get you started if this is your first Flutter project:
+### Login Page
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<p align="center">
+  <img src="screenshots/login1.png" width="300">
+  <img src="screenshots/login2.png" width="300">
+  <img src="screenshots/login3.png" width="300">
+</p>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### After Login
+
+<p align="center">
+  <img src="screenshots/drawer_menu2.png" width="300">
+  <img src="screenshots/home2.png" width="300">
+</p>
+
+### To Do List
+
+<p align="center">
+  <img src="screenshots/todo1.png" width="300">
+  <img src="screenshots/todo2.png" width="300">
+</p>
+
+### Movies App
+
+<p align="center">
+  <img src="screenshots/movies_home.png" width="300">
+  <img src="screenshots/movie_details.png" width="300">
+</p>
+
+## 🌐 Live Demo
+
+🚀 [View Live Website] comming ...
+
+## 👨‍💻 Author
+
+**Mohamed NGADI**
